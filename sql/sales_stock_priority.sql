@@ -21,7 +21,7 @@ inbound_agg AS (
       `SPO#`                                        AS spo,
       MIN(Tgl)                                      AS first_inbound
     FROM `bigquery-project-dicky.sales_priority.in_finished_good_date`
-    WHERE 'SPO#' IS NOT NULL
+    WHERE `SPO#` IS NOT NULL
       AND Tgl  IS NOT NULL
     GROUP BY `SPO#`
 ),
@@ -29,7 +29,7 @@ inbound_agg AS (
 sales_clean AS (
   SELECT                                                                     
         `SPO#`                                      AS spo,
-        SAFE_CAST(REPLACE(CAST('Qty SPO' AS STRING), ',', '.') AS NUMERIC) AS qty_schedule
+        SAFE_CAST(REPLACE(CAST(`Qty SPO` AS STRING), ',', '.') AS NUMERIC) AS qty_schedule
     FROM `bigquery-project-dicky.sales_priority.sales_schedule`
     WHERE `SPO#` IS NOT NULL
       AND `SPO#` != ''
