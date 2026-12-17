@@ -56,6 +56,6 @@ The entire analysis process is structured in a modular fashion within a single S
 
 ## 📊 Key Findings & Recommendations
 * **Key Finding:** There are 66 orders that are over a year old and must be sold off immediately to prevent them from becoming deadstock.
-* **Recommended Action:** Focus on the top 20 orders—as identified in the `03_sales_priority_ranking.sql` file—to offer to customers, including a small discount as a form of compensation, similar to a clearance sale.
+* **Recommended Action:** Focus on the top 20 orders—as identified in the `sales_stock_priority.sql` file—to offer to customers, including a small discount as a form of compensation, similar to a clearance sale.
 
-![Hasil Prioritas Stok](assets/sales_stock_priority.png)
+![Stock Priority Result](assets/sales_stock_priority.png)
