@@ -1,7 +1,7 @@
 # bigquery_sales_inventory_age
 SQL data analysis project in Google BigQuery to evaluate finished goods inventory aging and prioritize stock for sales clearance.
 
-📄 **Read the full case study explanation on Medium: .....** 
+📄 **Read the full case study explanation on Medium: (https://medium.com/@dickyabrians/leveraging-product-age-data-to-mitigate-deadstock-risk-for-improving-sales-performance-using-sql-10ec5514aa92?sharedUserId=dickyabrians)** 
 
 ## 📌 Project Background & Objectives
 The accumulation of old stock in the finished goods warehouse risks degrading product quality, consuming storage space, and tying up cash flow. This project aims to:
